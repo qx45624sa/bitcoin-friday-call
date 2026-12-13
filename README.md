@@ -6,7 +6,7 @@
 
 One exact Bitcoin USD price call for next Friday, with the single reason behind it, for the [make.fun](https://make.fun) bounty. The program writes exactly one line:
 
-> Bitcoin $48,760 next Friday, Dec 18: dealer hedging into the monthly options expiry pins spot just under the $49,000 call wall, capping short-covering.
+> Bitcoin $48,760 next Friday, Dec 18: monthly options expiry pins spot under the $49,000 call wall as dealer hedging caps every short-covering rally.
 
 ## Run it
 
